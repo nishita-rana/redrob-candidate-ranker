@@ -1,0 +1,21 @@
+# Discard large datasets and hackathon archive bundles
+[PUB] India_runs_data_and_ai_challenge/
+__MACOSX/
+*.jsonl
+*.jsonl.gz
+*.docx
+
+# OS metadata files
+.DS_Store
+Thumbs.db
+
+# Python files
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.pytest_cache/
+.venv/
+venv/
+ENV/
+env/
